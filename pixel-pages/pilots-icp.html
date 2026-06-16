@@ -1037,13 +1037,13 @@ h1.headline .accent { color: var(--orange); }
         <small>One · Reg D 506(c)</small>
       </div>
     </div>
-    <div class="meta">Private Placement · Accredited Investors</div>
+    <div class="meta">Private Placement · For Accredited Pilots</div>
   </header>
 
   <section class="hero">
-    <div class="eyebrow">Investor Briefing · 2026</div>
+    <div class="eyebrow">For Pilots · Investor Briefing 2026</div>
     <h1 class="headline">Is this a<br/><span class="accent">fit?</span></h1>
-    <p class="sub">A 90-second qualification unlocks the full <b>PetroVybe ONE</b> investor brief — thesis, economics, tax treatment, institutional backing.</p>
+    <p class="sub">Built for pilots. A 90-second qualification unlocks the full <b>PetroVybe ONE</b> investor brief — thesis, economics, tax treatment, institutional backing.</p>
   </section>
 
   <!-- ===== IN-FLOW TICKER (above the form, no longer fixed-bottom) ===== -->
@@ -1095,7 +1095,7 @@ h1.headline .accent { color: var(--orange); }
             </button>
           </div>
           <p class="step-hint">
-            <b style="color:var(--ink);">Accredited:</b> $1M+ net worth (ex. primary residence), $200K+ income ($300K with spouse), or holder of Series 7, 65, or 82.
+            <b style="color:var(--ink);">Accredited:</b> $1M+ net worth (ex. primary residence), $200K+ income ($300K with spouse), or holder of Series 7, 65, or 82. Many captains and senior first officers qualify on income alone.
           </p>
           <div class="nav">
             <span></span>
@@ -1266,15 +1266,15 @@ h1.headline .accent { color: var(--orange); }
               <div class="test-grid">
                 <div class="test-card featured">
                   <p class="test-quote">The level of transparency and communication before I made my investment decision was exceptional and unmatched by any other sponsor I've worked with.</p>
-                  <div class="test-attr">Current PetroVybe Partner</div>
+                  <div class="test-attr">Airline Pilot · PetroVybe Partner</div>
                 </div>
                 <div class="test-card">
                   <p class="test-quote">Due diligence was robust, transparent, and responsive.</p>
-                  <div class="test-attr">Current PetroVybe Partner</div>
+                  <div class="test-attr">Airline Pilot · PetroVybe Partner</div>
                 </div>
                 <div class="test-card">
                   <p class="test-quote">The team acknowledged the risks, then walked through the technology, resources, and process they use to pursue the best possible results.</p>
-                  <div class="test-attr">Current PetroVybe Partner</div>
+                  <div class="test-attr">Airline Pilot · PetroVybe Partner</div>
                 </div>
               </div>
             </div>
@@ -1584,7 +1584,7 @@ function fireFacebookLead(payload) {
       // Standard params Facebook recognizes
       value:            leadValue,
       currency:         'USD',
-      content_name:     'PetroVybe ONE Investor Brief',
+      content_name:     'PetroVybe ONE Investor Brief — Pilots',
       content_category: 'Investor Qualification',
       // Custom params — useful for filtering / optimizing toward A/B grades
       grade:            payload.grade,
@@ -1891,7 +1891,7 @@ async function submitForm() {
     score,
     grade,
     black,
-    source: 'invest.petrovybe — opportunity/2026',
+    source: 'invest.petrovybe — pilots/2026',
     submittedAt: new Date().toISOString(),
     page: location.href,
     ...(window._pvAttribution || {})
@@ -2061,7 +2061,7 @@ if (callnowBtn) {
       next_open:    inHours ? null : getNextBusinessOpenLabel(),
       requestedAt:  new Date().toISOString(),
       page:         location.href,
-      source:       'invest.petrovybe — opportunity/2026',
+      source:       'invest.petrovybe — pilots/2026',
       ...(window._pvAttribution || {})
     };
 
